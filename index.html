@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Azor Álvarez · Pintura abstracta y expresionista. Obra original disponible." />
+  <title>AZOR · Obra original</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <span class="loader__brand">AZOR</span>
+      <span class="loader__line"></span>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">AZOR</a>
+    <ul class="nav__links">
+      <li><a href="#obra">Obra</a></li>
+      <li><a href="#artista">Artista</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="https://instagram.com/azoralvarezartista" target="_blank" class="nav__ig" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#obra">Obra</a>
+    <a href="#artista">Artista</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://instagram.com/azoralvarezartista" target="_blank">Instagram</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero__meta">
+      <span>2026 · Colección actual</span>
+      <span>Veracruz · México</span>
+    </div>
+    <h1 class="hero__title">
+      <span class="word"><span>A</span></span><span class="word"><span>Z</span></span><span class="word"><span>O</span></span><span class="word"><span>R</span></span>
+    </h1>
+    <p class="hero__manifest" data-reveal>
+      Pintura como gesto, como huella, como respuesta.
+      Obra original sobre tela y papel.
+    </p>
+    <div class="hero__bottom" data-reveal>
+      <a href="#obra" class="hero__cta">
+        <span>Ver la obra</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+      <span class="hero__count">10 piezas · 6 disponibles</span>
+    </div>
+  </header>
+
+  <!-- ============ INTRO / MANIFIESTO ============ -->
+  <section class="manifest">
+    <div class="manifest__inner">
+      <span class="eyebrow"><span class="dot"></span> Manifiesto</span>
+      <p class="manifest__text">
+        Cada cuadro nace de un <em>impulso</em>. El color decide antes que la razón. La forma no representa, <em>existe</em>. Lo que ves no es una imagen — es el rastro físico de un momento que ya pasó.
+      </p>
+      <span class="manifest__signature">— Azor</span>
+    </div>
+  </section>
+
+  <!-- ============ OBRAS ============ -->
+  <section class="obras" id="obra">
+    <header class="obras__head">
+      <span class="eyebrow"><span class="dot"></span> Catálogo</span>
+      <h2 class="section-title">La obra</h2>
+      <p class="obras__sub">
+        Diez piezas. Cada una existe una sola vez. Las disponibles pueden adquirirse directamente al artista.
+      </p>
+
+      <div class="obras__filters" id="filters">
+        <button class="filter active" data-filter="all">Todas <span>10</span></button>
+        <button class="filter" data-filter="available">Disponibles <span>6</span></button>
+        <button class="filter" data-filter="sold">Vendidas <span>4</span></button>
+      </div>
+    </header>
+
+    <div class="obras__grid" id="obrasGrid">
+      <!-- renderizado por JS -->
+    </div>
+  </section>
+
+  <!-- ============ ARTISTA ============ -->
+  <section class="artista" id="artista">
+    <div class="artista__wrap">
+      <div class="artista__text">
+        <span class="eyebrow"><span class="dot"></span> Sobre el artista</span>
+        <h2 class="section-title light">
+          <em>Azor</em> trabaja con el color como quien escucha.
+        </h2>
+        <p>
+          Su práctica se mueve entre el expresionismo abstracto y la materia gestual. Cada obra es una negociación entre el azar y la decisión: capas que se acumulan, se borran, regresan.
+        </p>
+        <a href="https://instagram.com/azoralvarezartista" target="_blank" class="artista__ig">
+          <i class="fa-brands fa-instagram"></i>
+          <span>@azoralvarezartista</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+        <p class="artista__note">
+          <i class="fa-solid fa-circle-info"></i>
+          Texto provisional — pendiente de bio definitiva del cliente.
+        </p>
+      </div>
+
+      <div class="artista__photo">
+        <div class="artista__photoPlaceholder">
+          <i class="fa-solid fa-user"></i>
+          <span>Foto del artista</span>
+          <small>pendiente</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="contacto" id="contacto">
+    <div class="contacto__inner">
+      <span class="eyebrow"><span class="dot"></span> Contacto directo</span>
+      <h2 class="section-title">
+        Para adquirir una obra,<br/>
+        <em>escribe directo al artista.</em>
+      </h2>
+      <p class="contacto__sub">
+        Las consultas se atienden personalmente. Sin intermediarios.
+      </p>
+
+      <div class="contacto__btns">
+        <a href="https://wa.me/522291320099?text=Hola%20Azor%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20tu%20obra." class="btn btn--primary">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Escribir por WhatsApp</span>
+        </a>
+        <a href="https://instagram.com/azoralvarezartista" target="_blank" class="btn btn--ghost">
+          <i class="fa-brands fa-instagram"></i>
+          <span>@azoralvarezartista</span>
+        </a>
+      </div>
+
+      <p class="contacto__phone">
+        <i class="fa-solid fa-phone"></i>
+        +52 229 132 0099
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__brand">AZOR</div>
+    <div class="footer__cols">
+      <div>
+        <small>© 2026 Azor Álvarez · Todos los derechos reservados.</small>
+      </div>
+      <div>
+        <a href="https://instagram.com/azoralvarezartista" target="_blank">Instagram</a>
+        <span>·</span>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX OBRA ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Cerrar">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Anterior">
+      <i class="fa-solid fa-arrow-left"></i>
+    </button>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Siguiente">
+      <i class="fa-solid fa-arrow-right"></i>
+    </button>
+
+    <div class="lightbox__content">
+      <div class="lightbox__imgWrap">
+        <img id="lbImg" src="" alt="" />
+      </div>
+      <div class="lightbox__info" id="lbInfo">
+        <!-- renderizado por JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FLOATING WHATSAPP ============ -->
+  <a href="https://wa.me/522291320099?text=Hola%20Azor%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20tu%20obra." class="float-wa" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
